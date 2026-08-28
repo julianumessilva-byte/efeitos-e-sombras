@@ -1,30 +1,47 @@
+<!-- index.html -->
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Cards Interativos com Hover</title>
+  <title>Feed de Postagens Interativo</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="theme-toggle">
-    <button id="toggle-theme">Alternar Modo Escuro</button>
-  </div>
+  <header class="header">
+    <h1>Meu Feed de Artigos</h1>
+    <p>Explore as publicações mais recentes da nossa plataforma interativa.</p>
+    <div class="theme-toggle">
+      <button id="toggle-theme">Alternar Modo Escuro</button>
+    </div>
+  </header>
 
   <main class="container">
     <article class="card">
-      <h2>Postagem 1</h2>
-      <p>Este é um exemplo de cartão de postagem interativo. Passe o mouse para ver a animação e o efeito de sombra.</p>
+      <span class="tag">Tecnologia</span>
+      <h2>Entendendo Efeitos CSS Hover e Scale</h2>
+      <p>O seletor :hover permite aplicar modificações visuais dinâmicas nos elementos HTML sempre que o cursor do usuário passa sobre eles. Usar transform: scale(1.02) cria uma animação fluida de ampliação sem desalinhar o layout da página.</p>
+      <div class="card-footer">
+        <small>Publicado em 28 de Agosto, 2026</small>
+      </div>
     </article>
 
     <article class="card">
-      <h2>Postagem 2</h2>
-      <p>No modo escuro, a sombra do card muda para uma variação brilhante para manter a profundidade visível.</p>
+      <span class="tag">Design UI/UX</span>
+      <h2>A Importância das Sombras no Modo Escuro</h2>
+      <p>Em temas escuros, sombras pretas tradicionais tendem a desaparecer. Para resolver isso e manter a noção de profundidade e elevação, utiliza-se cores brilhantes ou tons sutis de azul e cinza claro nas propriedades de box-shadow.</p>
+      <div class="card-footer">
+        <small>Publicado em 27 de Agosto, 2026</small>
+      </div>
     </article>
 
     <article class="card">
-      <h2>Postagem 3</h2>
-      <p>Desenvolvido com HTML5, CSS3 transitions e JavaScript simples para alternar o tema.</p>
+      <span class="tag">Desenvolvimento Web</span>
+      <h2>Construindo Interfaces Modernas com CSS</h2>
+      <p>Combinar variáveis CSS (:root) com transições suaves proporciona uma experiência do usuário extremamente rica. As transições controlam a velocidade das mudanças de cor e tamanho, tornando a navegação leve e profissional.</p>
+      <div class="card-footer">
+        <small>Publicado em 25 de Agosto, 2026</small>
+      </div>
     </article>
   </main>
 
