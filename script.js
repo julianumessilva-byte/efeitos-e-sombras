@@ -1,9 +1,6 @@
-document.addEventListener('DOMContentLoaded', () => {
-  const buttons = document.querySelectorAll('.card-button');
+// script.js
+const toggleBtn = document.getElementById('toggle-theme');
 
-  buttons.forEach((button, index) => {
-    button.addEventListener('click', () => {
-      alert(`Você clicou para ler a postagem ${index + 1}!`);
-    });
-  });
+toggleBtn.addEventListener('click', () => {
+  document.body.classList.toggle('dark-mode');
 });
