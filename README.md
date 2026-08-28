@@ -1,36 +1,21 @@
-# 🚀 Desafio CSS Flexbox - Lista de Postagens Interativas
+# Cards Interativos com Efeito Hover e Modo Escuro
 
-Este repositório contém o código desenvolvido para o desafio de estilização de cartões utilizando **CSS Flexbox**, micro-interações e suporte ao **Modo Escuro (Dark Mode)**.
+Este projeto apresenta cartões de postagem (`<article>`) interativos com suporte a modo claro e escuro, utilizando variáveis CSS para dinamizar os efeitos de elevação (`scale`) e sombra (`box-shadow`).
 
----
+## 🚀 Funcionalidades
 
-## 🎯 Objetivos Concluídos
-
-1. **Layout em Linha (`flex-direction: row`)**:
-   - Conteúdo interno do `article` (imagem, texto e botão) organizado horizontalmente.
-2. **Largura Total (`flex: 1 1 100%`)**:
-   - Cada card ajustado para ocupar 100% da largura do container principal.
-3. **Alinhamento Diferenciado (`align-self: flex-start`)**:
-   - O botão de ação utiliza `align-self` para se posicionar no topo do card, quebrando o alinhamento centralizado padrão.
-4. **Animação no Hover (`transform: scale(1.02)`)**:
-   - O card amplia levemente ao passar o mouse.
-5. **Efeito Zoom na Imagem (`transform: scale(1.1)`)**:
-   - A imagem amplia suavemente dentro do container com `overflow: hidden`.
-6. **Efeito de Sombra e Modo Escuro (`dark mode`)**:
-   - Sombras intensificadas no `:hover`. No modo escuro, utiliza variações em **azul brilhante** para garantir profundidade visual sobre fundos escuros.
-
----
+- **Aumento Suave (Scale):** Ao passar o mouse sobre o card, ele aumenta levemente usando `transform: scale(1.02)`.
+- **Efeito de Profundidade:** A sombra intensifica no modo claro (`:hover`).
+- **Modo Escuro com Destaque:** No modo escuro, a sombra do card assume um tom azul brilhante (`rgba(0, 168, 255, 0.4)`) para manter o efeito de profundidade visível.
+- **Alternância de Tema:** Botão simples em JavaScript para alternar entre os temas claro e escuro.
 
 ## 🛠️ Tecnologias Utilizadas
 
-- **HTML5**: Estruturação semântica da página.
-- **CSS3**: Flexbox, Variáveis CSS, Transições, Animações e Media Queries para Dark Mode.
-- **JavaScript**: Interatividade nos botões de ação.
+- **HTML5:** Estruturação semântica com a tag `<article>`.
+- **CSS3:** Variáveis CSS, seletor `:hover`, `transform` e `box-shadow`.
+- **JavaScript:** Manipulação de classes DOM para alternar o tema.
 
----
+## 📂 Como Executar
 
-## 💻 Como Executar o Projeto
-
-1. Clone este repositório:
-   ```bash
-   git clone [https://github.com/seu-usuario/seu-repositorio.git](https://github.com/seu-usuario/seu-repositorio.git)
+1. Clone o repositório ou baixe os arquivos.
+2. Abra o arquivo `index.html` em qualquer navegador.
