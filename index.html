@@ -1,34 +1,30 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lista de Postagens Horizontais - Desafio CSS Flexbox</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cards Interativos com Hover</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <div class="theme-toggle">
+    <button id="toggle-theme">Alternar Modo Escuro</button>
+  </div>
 
   <main class="container">
     <article class="card">
-      <div class="image-container">
-        <img class="card-image" src="https://picsum.photos/600/400?random=1" alt="Imagem da Postagem 1">
-      </div>
-      <div class="card-content">
-        <h2 class="card-title">Desenvolvimento Web Moderno</h2>
-        <p class="card-text">Aprenda a criar interfaces incríveis utilizando CSS Flexbox e boas práticas de design responsivo para destacar suas aplicações na web.</p>
-      </div>
-      <button class="card-button">Leia mais</button>
+      <h2>Postagem 1</h2>
+      <p>Este é um exemplo de cartão de postagem interativo. Passe o mouse para ver a animação e o efeito de sombra.</p>
     </article>
 
     <article class="card">
-      <div class="image-container">
-        <img class="card-image" src="https://picsum.photos/600/400?random=2" alt="Imagem da Postagem 2">
-      </div>
-      <div class="card-content">
-        <h2 class="card-title">Dominando o CSS Flexbox</h2>
-        <p class="card-text">Compreenda como controlar o alinhamento individual de elementos com align-self e ajustar o tamanho dos containers usando propriedades flex.</p>
-      </div>
-      <button class="card-button">Leia mais</button>
+      <h2>Postagem 2</h2>
+      <p>No modo escuro, a sombra do card muda para uma variação brilhante para manter a profundidade visível.</p>
+    </article>
+
+    <article class="card">
+      <h2>Postagem 3</h2>
+      <p>Desenvolvido com HTML5, CSS3 transitions e JavaScript simples para alternar o tema.</p>
     </article>
   </main>
 
