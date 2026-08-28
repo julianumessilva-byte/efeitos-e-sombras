@@ -3,17 +3,23 @@
   --bg-color: #f4f6f9;
   --card-bg: #ffffff;
   --text-color: #333333;
-  --shadow-color: rgba(0, 0, 0, 0.1);
-  --shadow-hover: rgba(0, 0, 0, 0.25);
-  --border-color: #e0e0e0;
+  --text-muted: #666666;
+  --tag-bg: #e1f0ff;
+  --tag-color: #0066cc;
+  --shadow-color: rgba(0, 0, 0, 0.08);
+  --shadow-hover: rgba(0, 0, 0, 0.18);
+  --border-color: #e2e8f0;
 }
 
 body.dark-mode {
   --bg-color: #121214;
   --card-bg: #1e1e24;
   --text-color: #e1e1e6;
-  --shadow-color: rgba(0, 0, 0, 0.5);
-  --shadow-hover: rgba(0, 168, 255, 0.4); /* Sombra azul brilhante no modo escuro */
+  --text-muted: #a0a0b0;
+  --tag-bg: #1a2b4c;
+  --tag-color: #4da6ff;
+  --shadow-color: rgba(0, 0, 0, 0.4);
+  --shadow-hover: rgba(0, 168, 255, 0.35); /* Sombra azul brilhante destacada no modo escuro */
   --border-color: #2d2d35;
 }
 
@@ -23,53 +29,105 @@ body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   margin: 0;
   padding: 2rem;
-  transition: background-color 0.3s, color 0.3s;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.header {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 3rem auto;
+}
+
+.header h1 {
+  margin-bottom: 0.5rem;
+}
+
+.header p {
+  color: var(--text-muted);
 }
 
 .theme-toggle {
-  text-align: center;
-  margin-bottom: 2rem;
+  margin-top: 1.5rem;
 }
 
 button {
-  padding: 0.6rem 1.2rem;
-  font-size: 1rem;
+  padding: 0.7rem 1.4rem;
+  font-size: 0.95rem;
+  font-weight: 600;
   cursor: pointer;
   border: none;
-  border-radius: 6px;
+  border-radius: 8px;
   background-color: #007acc;
   color: #ffffff;
-  transition: background-color 0.2s;
+  transition: background-color 0.2s ease, transform 0.1s ease;
 }
 
 button:hover {
   background-color: #005999;
 }
 
+button:active {
+  transform: scale(0.98);
+}
+
 .container {
   display: flex;
-  gap: 1.5rem;
+  gap: 2rem;
   justify-content: center;
   flex-wrap: wrap;
-  max-width: 1000px;
+  max-width: 1100px;
   margin: 0 auto;
 }
 
-/* Estilo base dos cards */
+/* Estilo base do cartão de postagem (article) */
 article.card {
   background-color: var(--card-bg);
   border: 1px solid var(--border-color);
   border-radius: 12px;
-  padding: 1.5rem;
-  width: 280px;
-  box-shadow: 0 4px 6px var(--shadow-color);
+  padding: 1.8rem;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 4px 10px var(--shadow-color);
   
-  /* Transição suave para scale e box-shadow */
+  /* Transição suave para o efeito de ampliação e sombra */
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* Efeito Hover nos cards */
+.tag {
+  align-self: flex-start;
+  background-color: var(--tag-bg);
+  color: var(--tag-color);
+  font-size: 0.8rem;
+  font-weight: bold;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+article.card h2 {
+  font-size: 1.25rem;
+  margin: 0 0 0.8rem 0;
+  line-height: 1.4;
+}
+
+article.card p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.card-footer {
+  border-top: 1px solid var(--border-color);
+  padding-top: 1rem;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+/* Regra principal do desafio: Hover com Scale e Sombra dinâmica */
 article.card:hover {
   transform: scale(1.02);
-  box-shadow: 0 10px 20px var(--shadow-hover);
+  box-shadow: 0 12px 24px var(--shadow-hover);
 }
