@@ -1,21 +1,33 @@
-# Cards Interativos com Efeito Hover e Modo Escuro
+<!-- README.md -->
+# Cartões de Postagem Interativos com CSS Transitions e Dark Mode
 
-Este projeto apresenta cartões de postagem (`<article>`) interativos com suporte a modo claro e escuro, utilizando variáveis CSS para dinamizar os efeitos de elevação (`scale`) e sombra (`box-shadow`).
+Este repositório contém o código de uma interface responsiva de cartões de artigos (`<article>`). O projeto implementa microinterações de feedback visual através de CSS, além de um sistema dinâmico de alteração de tema (Modo Claro / Modo Escuro).
 
-## 🚀 Funcionalidades
+## 📌 Principais Destaques do Projeto
 
-- **Aumento Suave (Scale):** Ao passar o mouse sobre o card, ele aumenta levemente usando `transform: scale(1.02)`.
-- **Efeito de Profundidade:** A sombra intensifica no modo claro (`:hover`).
-- **Modo Escuro com Destaque:** No modo escuro, a sombra do card assume um tom azul brilhante (`rgba(0, 168, 255, 0.4)`) para manter o efeito de profundidade visível.
-- **Alternância de Tema:** Botão simples em JavaScript para alternar entre os temas claro e escuro.
+### 1. Efeito Hover Dinâmico (`transform: scale`)
+Ao passar o ponteiro do mouse sobre cada um dos cards de postagem, o elemento sofre uma leve ampliação proporcional através da propriedade `transform: scale(1.02)`. A animação é controlada via `transition`, garantindo movimento fluido.
 
-## 🛠️ Tecnologias Utilizadas
+### 2. Sombra Adaptativa (`box-shadow`)
+Para garantir uma boa percepção de profundidade em diferentes temas visuais:
+- **No Modo Claro:** A sombra ganha mais intensidade de opacidade no `:hover`.
+- **No Modo Escuro:** A sombra adquire um tom azul brilhante (`rgba(0, 168, 255, 0.35)`), fazendo com que o efeito de elevação continue nítido mesmo sobre um fundo totalmente escuro.
 
-- **HTML5:** Estruturação semântica com a tag `<article>`.
-- **CSS3:** Variáveis CSS, seletor `:hover`, `transform` e `box-shadow`.
-- **JavaScript:** Manipulação de classes DOM para alternar o tema.
+### 3. Variáveis CSS (`:root`)
+Todas as cores do sistema, fundos, textos e sombras utilizam variáveis personalizadas para facilitar a alteração rápida de temas sem duplicação de regras no CSS.
 
-## 📂 Como Executar
+---
 
-1. Clone o repositório ou baixe os arquivos.
-2. Abra o arquivo `index.html` em qualquer navegador.
+## 💻 Tecnologias Utilizadas
+
+- **HTML5:** Estrutura semântica utilizando `<header>`, `<main>`, `<article>` e `<footer>`.
+- **CSS3:** Flexbox, Custom Properties (Variáveis CSS), `:hover`, `transform` e `box-shadow`.
+- **JavaScript:** Manipulação do DOM para controle do estado do Modo Escuro.
+
+---
+
+## 📂 Como Utilizar no seu Computador
+
+1. Baixe os arquivos do repositório ou faça o clone via terminal:
+   ```bash
+   git clone [https://github.com/seu-usuario/nome-do-repositorio.git](https://github.com/seu-usuario/nome-do-repositorio.git)
